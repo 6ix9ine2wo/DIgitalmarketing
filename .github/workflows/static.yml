@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing & SEO Expert | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #050505;
+            --card: #121212;
+            --accent: #00f2ff;
+            --purple: #7000ff;
+            --text: #ffffff;
+            --dim: #a0a0a0;
+            --grad: linear-gradient(135deg, #00f2ff, #7000ff);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', 'Segoe UI', sans-serif; }
+        body { background: var(--bg); color: var(--text); overflow-x: hidden; }
+
+        /* --- Header --- */
+        header {
+            height: 45vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 { font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 900; line-height: 1; margin-bottom: 10px; }
+        .glow { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* --- Dynamic Scrolling Marquee --- */
+        .marquee-wrapper {
+            background: var(--purple);
+            padding: 25px 0;
+            transform: skewY(-1deg);
+            width: 120%;
+            margin-left: -10%;
+            overflow: hidden;
+            display: flex;
+            border-top: 2px solid var(--accent);
+            border-bottom: 2px solid var(--accent);
+            margin-bottom: 60px;
+        }
+
+        .marquee-text {
+            font-size: 2.5rem;
+            font-weight: 900;
+            white-space: nowrap;
+            display: flex;
+            gap: 60px;
+            will-change: transform;
+        }
+
+        /* --- Bento Grid --- */
+        .grid {
+            max-width: 1100px;
+            margin: 0 auto 100px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid #222;
+            border-radius: 28px;
+            padding: 35px;
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .card:hover { border-color: var(--accent); transform: scale(1.02); box-shadow: 0 10px 30px rgba(0,242,255,0.1); }
+        
+        .full-width { grid-column: span 2; }
+        
+        h3 { color: var(--accent); margin-bottom: 15px; font-size: 1.6rem; letter-spacing: -0.5px; }
+
+        /* --- Skill & Tool Tags --- */
+        .tag-container { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .tag {
+            background: #1d1d21;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            border: 1px solid #333;
+            color: #efefef;
+        }
+        .tag i { margin-right: 8px; color: var(--accent); }
+
+        /* --- Contact Box --- */
+        .contact-card {
+            background: linear-gradient(145deg, #0f0f0f, #1a1a1a);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-group { display: flex; gap: 20px; margin-top: 25px; }
+        .contact-btn {
+            width: 65px;
+            height: 65px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+        .whatsapp { background: #25D366; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.3); }
+        .mail { background: #ea4335; box-shadow: 0 8px 20px rgba(234, 67, 53, 0.3); }
+        .contact-btn:hover { transform: translateY(-8px) rotate(5deg); filter: brightness(1.2); }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+            .full-width { grid-column: span 1; }
+            header { height: 35vh; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <p style="letter-spacing: 4px; color: var(--dim); font-size: 0.8rem; margin-bottom: 15px;">STRATEGY • DESIGN • GROWTH</p>
+        <h1>DIGITAL <span class="glow">EXPERT</span></h1>
+    </header>
+
+    <div class="marquee-wrapper">
+        <div class="marquee-text" id="scrollMarquee">
+            <span>SEO MASTERY</span> <span>•</span> <span>GOOGLE ADS</span> <span>•</span> <span>META SUITE</span> <span>•</span> 
+            <span>AFFILIATE MARKETING</span> <span>•</span> <span>CONTENT WRITING</span> <span>•</span> <span>YOUTUBE THUMBNAILS</span> <span>•</span>
+            <span>SEO MASTERY</span> <span>•</span> <span>GOOGLE ADS</span> <span>•</span> <span>META SUITE</span>
+        </div>
+    </div>
+
+    <div class="grid">
+        <div class="card full-width">
+            <h3>Digital Marketing & SEO</h3>
+            <p style="color: var(--dim); max-width: 600px;">I drive ROI using data-backed Google Ads campaigns and technical SEO strategies that rank your business on page one.</p>
+            <div class="tag-container">
+                <div class="tag">Search Engine Optimization</div>
+                <div class="tag">Meta Business Suite</div>
+                <div class="tag">Google Ads Specialist</div>
+                <div class="tag">Engagement Growth</div>
+                <div class="tag">Affiliate Marketing</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Creative Tools</h3>
+            <p style="color: var(--dim);">Tools I use for high-converting content.</p>
+            <div class="tag-container">
+                <div class="tag"><i class="fa-solid fa-palette"></i> Canva</div>
+                <div class="tag"><i class="fa-solid fa-note-sticky"></i> Notion</div>
+                <div class="tag"><i class="fa-solid fa-video"></i> Video Editing</div>
+                <div class="tag"><i class="fa-solid fa-image"></i> YT Thumbnails</div>
+            </div>
+        </div>
+
+        <div class="card contact-card">
+            <h3>Let's Connect</h3>
+            <p style="color: var(--dim);">Available for freelance & consultations.</p>
+            <div class="btn-group">
+                <a href="https://wa.me/YOUR_NUMBER" class="contact-btn whatsapp" title="WhatsApp Me">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="mailto:your@email.com" class="contact-btn mail" title="Email Me">
+                    <i class="fa-regular fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="card full-width">
+            <h3>Content Writing & Social Posts</h3>
+            <p style="color: var(--dim);">Creating viral-ready Instagram posts and SEO-optimized blogs that resonate with your target audience.</p>
+        </div>
+    </div>
+
+    <script>
+        // Scroll-linked animation for the purple skill bar
+        const marquee = document.getElementById('scrollMarquee');
+        
+        window.addEventListener('scroll', () => {
+            const scrollValue = window.pageYOffset;
+            // The 0.6 factor controls the speed of the slide
+            marquee.style.transform = `translateX(-${scrollValue * 0.6}px)`;
+        });
+    </script>
+</body>
+</html>
